@@ -1,0 +1,9 @@
+install|corepack yarn install --frozen-lockfile|0|68
+website-test|corepack yarn test|0|44
+website-build|corepack yarn build|0|5
+website-lint|corepack yarn lint|0|12
+api-lint|corepack yarn lint|0|10
+api-build|corepack yarn build|0|6
+api-build-cloud-functions|corepack yarn build:cloud-functions|0|4
+root-audit|corepack yarn run audit|1|2
+website-worker-dry-run|corepack yarn wrangler deploy --dry-run --outdir <scratch>/ev/vitest4/worker-out|0|1

@@ -1,0 +1,25 @@
+build/static/image/reef-check-logo.cbd1f5da.png   127.6 kB  
+build/static/image/house-of-fish.1ec99ed3.jpg     129.1 kB  
+build/static/image/dashboard.8fd5d9b4.jpg         137.2 kB  
+build/static/js/lib-react.dfbcfe42.js             139.8 kB     45.0 kB
+build/static/css/index.247ca83b.css               160.6 kB     29.5 kB
+build/static/image/404_click.4ea8ea56.png         183.1 kB  
+build/static/image/system_image.732b59f5.jpg      189.7 kB  
+build/static/image/map_long.da92431f.jpg          222.3 kB  
+build/static/image/Brazil.1eebb05c.jpg            231.4 kB  
+build/static/image/map.4ce88e0e.jpg               307.3 kB  
+build/static/image/hero-clownfish.2f98b1e9.jpg    319.4 kB  
+build/static/image/dashboard.d9b2ee0a.jpg         327.8 kB  
+build/static/image/image1.11b191a6.png            345.4 kB  
+build/static/image/image3.6185d5f0.png            399.9 kB  
+build/static/image/hero.5de1acbb.png              407.0 kB  
+build/static/image/reef-image.ef8753c3.jpg        439.5 kB  
+build/maplibre-gl-shared.mjs                      474.6 kB  
+build/static/image/image2.0854035b.png            486.5 kB  
+build/static/image/image4.54ee9a59.png            513.7 kB  
+build/static/js/index.cdbef47a.js                 619.1 kB     186.6 kB
+build/static/js/475.734b517b.js                   2932.2 kB    826.1 kB
+
+                                         Total:   10302.0 kB   7315.1 kB
+
+Done in 4.43s.

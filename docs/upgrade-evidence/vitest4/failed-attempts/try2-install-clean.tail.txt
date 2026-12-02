@@ -1,0 +1,15 @@
+(node:18834) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[1/5] Validating package.json...
+[2/5] Resolving packages...
+(node:18834) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+[3/5] Fetching packages...
+[4/5] Linking dependencies...
+error Invariant Violation: could not find a copy of vite to link in /home/user/aqualink-app/node_modules/website/node_modules/vitest/node_modules
+    at invariant (/root/.cache/node/corepack/v1/yarn/1.22.21/lib/cli.js:2318:15)
+    at PackageLinker.<anonymous> (/root/.cache/node/corepack/v1/yarn/1.22.21/lib/cli.js:48525:7)
+    at Generator.next (<anonymous>)
+    at step (/root/.cache/node/corepack/v1/yarn/1.22.21/lib/cli.js:310:30)
+    at /root/.cache/node/corepack/v1/yarn/1.22.21/lib/cli.js:321:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+info Visit https://yarnpkg.com/en/docs/cli/install for documentation about this command.

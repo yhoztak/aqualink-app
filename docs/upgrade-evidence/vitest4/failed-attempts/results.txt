@@ -1,0 +1,4 @@
+install-update|corepack yarn install|1|19
+try1-website-test|corepack yarn test|0|42
+try2-install-clean|corepack yarn install|1|54
+try3-install-with-vite-resolution|corepack yarn install|0|18

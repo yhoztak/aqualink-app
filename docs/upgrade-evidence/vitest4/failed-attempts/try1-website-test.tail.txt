@@ -1,0 +1,14 @@
+yarn run v1.22.21
+(node:17905) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+$ vitest --run
+
+ RUN  v4.1.12 /home/user/aqualink-app/packages/website
+
+
+ Test Files  77 passed | 2 skipped (79)
+      Tests  127 passed | 2 skipped | 1 todo (130)
+   Start at  06:23:35
+   Duration  41.61s (transform 8.11s, setup 4.13s, import 76.11s, tests 7.90s, environment 23.35s)
+
+Done in 42.00s.
