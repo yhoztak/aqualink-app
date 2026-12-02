@@ -1,0 +1,24 @@
+yarn run v1.22.21
+(node:17418) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+$ node scripts/yarn-audit-summary.js
+Blocking advisories:
+- moderate | minimatch | GHSA-c859-jr93-m5j4, CVE-2026-140006 | fix: Upgrade to version 11.0.8 or later | paths: 1
+  - api>typeorm>glob>minimatch
+- high | websocket-driver | GHSA-c4gv-fww2-jp3r, CVE-2026-140003 | fix: Upgrade to version 0.8.0 or later | paths: 2
+  - api>firebase-admin>@firebase/database-compat>@firebase/database>faye-websocket>websocket-driver
+  - website>firebase>@firebase/database>faye-websocket>websocket-driver
+- critical | websocket-driver | GHSA-v36f-rjg3-3v46, CVE-2026-140004 | fix: Upgrade to version 0.8.0 or later | paths: 2
+  - api>firebase-admin>@firebase/database-compat>@firebase/database>faye-websocket>websocket-driver
+  - website>firebase>@firebase/database>faye-websocket>websocket-driver
+- high | websocket-driver | GHSA-9g4r-f5gq-qjrr, CVE-2026-140005 | fix: Upgrade to version 0.8.0 or later | paths: 2
+  - api>firebase-admin>@firebase/database-compat>@firebase/database>faye-websocket>websocket-driver
+  - website>firebase>@firebase/database>faye-websocket>websocket-driver
+- high | websocket-driver | GHSA-7487-9gcw-9w8w, CVE-2026-140001 | fix: Upgrade to version 0.8.1 or later | paths: 2
+  - api>firebase-admin>@firebase/database-compat>@firebase/database>faye-websocket>websocket-driver
+  - website>firebase>@firebase/database>faye-websocket>websocket-driver
+- high | websocket-driver | GHSA-v674-7268-hvqh, CVE-2026-140002 | fix: Upgrade to version 0.8.1 or later | paths: 2
+  - api>firebase-admin>@firebase/database-compat>@firebase/database>faye-websocket>websocket-driver
+  - website>firebase>@firebase/database>faye-websocket>websocket-driver
+error Command failed with exit code 1.
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.

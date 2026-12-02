@@ -1,0 +1,18 @@
+yarn run v1.22.21
+(node:11896) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+$ /home/user/aqualink-app/node_modules/.bin/wrangler deploy --dry-run --outdir <scratch>/ev/baseline/worker-out
+Proxy environment variables detected. We'll use your proxy for fetch requests.
+
+ ⛅️ wrangler 4.60.0 (update available 4.170.0)
+──────────────────────────────────────────────
+Total Upload: 769.23 KiB / gzip: 163.37 KiB
+Your Worker has access to the following bindings:
+Binding                                                                       Resource                  
+env.ASSETS                                                                    Assets                    
+env.NODE_VERSION ("24")                                                       Environment Variable      
+env.REACT_APP_API_BASE_URL ("https://production-dot-ocean-systems....")       Environment Variable      
+env.SKIP_DEPENDENCY_INSTALL (1)                                               Environment Variable      
+
+--dry-run: exiting now.
+Done in 0.99s.

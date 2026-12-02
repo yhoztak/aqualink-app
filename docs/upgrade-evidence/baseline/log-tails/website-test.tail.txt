@@ -1,0 +1,25 @@
+ ✓ src/common/UpdateInfo/index.test.tsx (1 test) 62ms
+ ✓ src/common/SiteDetails/Waves/index.test.tsx (1 test) 101ms
+ ✓ src/common/SiteDetails/CoralBleaching/index.test.tsx (1 test) 98ms
+ ✓ src/common/Dialog/index.test.tsx (1 test) 30ms
+ ✓ src/common/StatusSnackbar/index.test.tsx (1 test) 61ms
+ ✓ src/routes/RegisterSite/LocationMap/index.test.tsx (1 test) 44ms
+ ✓ src/common/RouteButtons/index.test.tsx (1 test) 53ms
+ ✓ src/common/SiteDetails/Surveys/AddButton/index.test.tsx (1 test) 49ms
+ ✓ src/routes/NotFound/index.test.tsx (1 test) 25ms
+ ✓ src/routes/SiteRoutes/SiteApplication/Form/index.test.tsx (1 test) 124ms
+ ✓ src/common/SiteDetails/WaterSampling/index.test.tsx (1 test) 155ms
+ ✓ src/routes/SiteRoutes/UploadData/Header.test.tsx (1 test) 59ms
+ ✓ src/routes/Examples/index.test.tsx (1 test) 131ms
+ ✓ src/common/Footer/index.test.tsx (1 test) 34ms
+ ✓ src/routes/Projects/index.test.tsx (1 test) 84ms
+ ✓ src/common/Chip/index.test.tsx (1 test) 76ms
+ ✓ src/routes/Blog/index.test.tsx (1 test) 98ms
+ ✓ src/routes/SiteRoutes/SiteApplication/Obligations/index.test.tsx (1 test) 25ms
+
+ Test Files  77 passed | 2 skipped (79)
+      Tests  127 passed | 2 skipped | 1 todo (130)
+   Start at  06:10:43
+   Duration  42.53s (transform 3.08s, setup 4.76s, collect 75.03s, tests 8.13s, environment 22.45s, prepare 4.67s)
+
+Done in 43.25s.

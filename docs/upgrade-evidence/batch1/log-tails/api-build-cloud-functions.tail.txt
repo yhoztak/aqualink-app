@@ -1,0 +1,5 @@
+yarn run v1.22.21
+(node:17382) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+$ node cloud-functions/add-entities.js && tsc -p ./cloud-functions/tsconfig.json && cp -rf ./assets ./cloud-functions/dist/assets
+Done in 4.78s.

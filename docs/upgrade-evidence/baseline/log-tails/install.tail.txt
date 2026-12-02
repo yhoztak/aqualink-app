@@ -1,0 +1,24 @@
+yarn install v1.22.21
+(node:9149) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[1/5] Validating package.json...
+[2/5] Resolving packages...
+warning Resolution field "@mapbox/jsonlint-lines-primitives@2.0.2" is incompatible with requested version "@mapbox/jsonlint-lines-primitives@^2.0.3"
+[3/5] Fetching packages...
+(node:9149) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+warning geotiff@1.0.9: The engine "browsers" appears to be invalid.
+warning chart.js@4.5.1: The engine "pnpm" appears to be invalid.
+[4/5] Linking dependencies...
+warning "workspace-aggregator-f99467b4-ccf7-4da0-93b1-cb9492ff243d > api > typeorm-seeding@1.6.1" has incorrect peer dependency "typeorm@^0.2.24".
+warning "workspace-aggregator-f99467b4-ccf7-4da0-93b1-cb9492ff243d > website > react-material-ui-carousel@3.4.2" has incorrect peer dependency "@mui/icons-material@^5.0.0".
+warning "workspace-aggregator-f99467b4-ccf7-4da0-93b1-cb9492ff243d > website > react-material-ui-carousel@3.4.2" has incorrect peer dependency "@mui/material@^5.0.0".
+warning "workspace-aggregator-f99467b4-ccf7-4da0-93b1-cb9492ff243d > website > react-material-ui-carousel@3.4.2" has incorrect peer dependency "@mui/system@^5.0.0".
+warning "workspace-aggregator-f99467b4-ccf7-4da0-93b1-cb9492ff243d > website > react-swipeable-bottom-sheet@1.1.2" has incorrect peer dependency "react@^16.13.0".
+warning "workspace-aggregator-f99467b4-ccf7-4da0-93b1-cb9492ff243d > website > react-swipeable-views@0.14.1" has incorrect peer dependency "react@^15.3.0 || ^16.0.0 || ^17.0.0".
+warning "workspace-aggregator-f99467b4-ccf7-4da0-93b1-cb9492ff243d > website > notistack > goober@2.1.18" has unmet peer dependency "csstype@^3.0.10".
+warning "workspace-aggregator-f99467b4-ccf7-4da0-93b1-cb9492ff243d > website > react-swipeable-views > react-swipeable-views-core@0.14.1" has incorrect peer dependency "react@^15.3.0 || ^16.0.0 || ^17.0.0".
+warning "workspace-aggregator-f99467b4-ccf7-4da0-93b1-cb9492ff243d > website > react-swipeable-views > react-swipeable-views-utils@0.14.1" has incorrect peer dependency "react@^15.3.0 || ^16.0.0 || ^17.0.0".
+warning "workspace-aggregator-f99467b4-ccf7-4da0-93b1-cb9492ff243d > website > react-swipeable-views > react-swipeable-views-utils > react-event-listener@0.6.7" has incorrect peer dependency "react@^16.3.0".
+[5/5] Building fresh packages...
+$ husky
+Done in 124.37s.

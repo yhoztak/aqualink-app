@@ -1,0 +1,9 @@
+install|corepack yarn install --frozen-lockfile|0|56
+website-test|corepack yarn test|0|44
+website-build|corepack yarn build|0|4
+website-lint|corepack yarn lint|0|14
+api-lint|corepack yarn lint|0|9
+api-build|corepack yarn build|0|6
+api-build-cloud-functions|corepack yarn build:cloud-functions|0|5
+root-audit|corepack yarn run audit|1|3
+website-worker-dry-run|corepack yarn wrangler deploy --dry-run --outdir <scratch>/ev/batch1/worker-out|0|1
